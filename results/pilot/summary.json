@@ -1,0 +1,396 @@
+{
+  "classes": [
+    "miniskirt",
+    "pretty25",
+    "tell_me"
+  ],
+  "measure": "train_window_accuracy",
+  "runs": [
+    {
+      "seconds": 1,
+      "seed": 42,
+      "windows": 112,
+      "correct": 107,
+      "accuracy": 0.9553571428571429,
+      "confusion": [
+        [
+          39,
+          0,
+          0
+        ],
+        [
+          0,
+          42,
+          0
+        ],
+        [
+          3,
+          2,
+          26
+        ]
+      ],
+      "errors": [
+        {
+          "video": "tell_me_01",
+          "center_s": 3.0,
+          "predicted": "miniskirt"
+        },
+        {
+          "video": "tell_me_01",
+          "center_s": 3.5,
+          "predicted": "miniskirt"
+        },
+        {
+          "video": "tell_me_01",
+          "center_s": 5.5,
+          "predicted": "pretty25"
+        },
+        {
+          "video": "tell_me_01",
+          "center_s": 6.0,
+          "predicted": "pretty25"
+        },
+        {
+          "video": "tell_me_01",
+          "center_s": 11.5,
+          "predicted": "miniskirt"
+        }
+      ],
+      "videos": [
+        {
+          "id": "miniskirt_01",
+          "actual": "miniskirt",
+          "prediction": "miniskirt",
+          "confidence": 0.8931959271430969
+        },
+        {
+          "id": "pretty25_01",
+          "actual": "pretty25",
+          "prediction": "pretty25",
+          "confidence": 0.9298616051673889
+        },
+        {
+          "id": "tell_me_01",
+          "actual": "tell_me",
+          "prediction": "tell_me",
+          "confidence": 0.7375117540359497
+        }
+      ],
+      "video_accuracy": 1.0
+    },
+    {
+      "seconds": 1,
+      "seed": 43,
+      "windows": 112,
+      "correct": 106,
+      "accuracy": 0.9464285714285714,
+      "confusion": [
+        [
+          35,
+          2,
+          2
+        ],
+        [
+          0,
+          40,
+          2
+        ],
+        [
+          0,
+          0,
+          31
+        ]
+      ],
+      "errors": [
+        {
+          "video": "miniskirt_01",
+          "center_s": 9.5,
+          "predicted": "pretty25"
+        },
+        {
+          "video": "miniskirt_01",
+          "center_s": 14.0,
+          "predicted": "tell_me"
+        },
+        {
+          "video": "miniskirt_01",
+          "center_s": 17.0,
+          "predicted": "pretty25"
+        },
+        {
+          "video": "miniskirt_01",
+          "center_s": 20.0,
+          "predicted": "tell_me"
+        },
+        {
+          "video": "pretty25_01",
+          "center_s": 1.0,
+          "predicted": "tell_me"
+        },
+        {
+          "video": "pretty25_01",
+          "center_s": 18.0,
+          "predicted": "tell_me"
+        }
+      ],
+      "videos": [
+        {
+          "id": "miniskirt_01",
+          "actual": "miniskirt",
+          "prediction": "miniskirt",
+          "confidence": 0.8032359480857849
+        },
+        {
+          "id": "pretty25_01",
+          "actual": "pretty25",
+          "prediction": "pretty25",
+          "confidence": 0.7870925664901733
+        },
+        {
+          "id": "tell_me_01",
+          "actual": "tell_me",
+          "prediction": "tell_me",
+          "confidence": 0.9623793363571167
+        }
+      ],
+      "video_accuracy": 1.0
+    },
+    {
+      "seconds": 1,
+      "seed": 44,
+      "windows": 112,
+      "correct": 107,
+      "accuracy": 0.9553571428571429,
+      "confusion": [
+        [
+          39,
+          0,
+          0
+        ],
+        [
+          5,
+          37,
+          0
+        ],
+        [
+          0,
+          0,
+          31
+        ]
+      ],
+      "errors": [
+        {
+          "video": "pretty25_01",
+          "center_s": 6.5,
+          "predicted": "miniskirt"
+        },
+        {
+          "video": "pretty25_01",
+          "center_s": 15.0,
+          "predicted": "miniskirt"
+        },
+        {
+          "video": "pretty25_01",
+          "center_s": 15.5,
+          "predicted": "miniskirt"
+        },
+        {
+          "video": "pretty25_01",
+          "center_s": 16.0,
+          "predicted": "miniskirt"
+        },
+        {
+          "video": "pretty25_01",
+          "center_s": 21.5,
+          "predicted": "miniskirt"
+        }
+      ],
+      "videos": [
+        {
+          "id": "miniskirt_01",
+          "actual": "miniskirt",
+          "prediction": "miniskirt",
+          "confidence": 0.9208387732505798
+        },
+        {
+          "id": "pretty25_01",
+          "actual": "pretty25",
+          "prediction": "pretty25",
+          "confidence": 0.6841698884963989
+        },
+        {
+          "id": "tell_me_01",
+          "actual": "tell_me",
+          "prediction": "tell_me",
+          "confidence": 0.9425815343856812
+        }
+      ],
+      "video_accuracy": 1.0
+    },
+    {
+      "seconds": 2,
+      "seed": 42,
+      "windows": 112,
+      "correct": 111,
+      "accuracy": 0.9910714285714286,
+      "confusion": [
+        [
+          39,
+          0,
+          0
+        ],
+        [
+          1,
+          41,
+          0
+        ],
+        [
+          0,
+          0,
+          31
+        ]
+      ],
+      "errors": [
+        {
+          "video": "pretty25_01",
+          "center_s": 21.5,
+          "predicted": "miniskirt"
+        }
+      ],
+      "videos": [
+        {
+          "id": "miniskirt_01",
+          "actual": "miniskirt",
+          "prediction": "miniskirt",
+          "confidence": 0.97743821144104
+        },
+        {
+          "id": "pretty25_01",
+          "actual": "pretty25",
+          "prediction": "pretty25",
+          "confidence": 0.8255364298820496
+        },
+        {
+          "id": "tell_me_01",
+          "actual": "tell_me",
+          "prediction": "tell_me",
+          "confidence": 0.9810383915901184
+        }
+      ],
+      "video_accuracy": 1.0
+    },
+    {
+      "seconds": 2,
+      "seed": 43,
+      "windows": 112,
+      "correct": 112,
+      "accuracy": 1.0,
+      "confusion": [
+        [
+          39,
+          0,
+          0
+        ],
+        [
+          0,
+          42,
+          0
+        ],
+        [
+          0,
+          0,
+          31
+        ]
+      ],
+      "errors": [],
+      "videos": [
+        {
+          "id": "miniskirt_01",
+          "actual": "miniskirt",
+          "prediction": "miniskirt",
+          "confidence": 0.9105583429336548
+        },
+        {
+          "id": "pretty25_01",
+          "actual": "pretty25",
+          "prediction": "pretty25",
+          "confidence": 0.9195844531059265
+        },
+        {
+          "id": "tell_me_01",
+          "actual": "tell_me",
+          "prediction": "tell_me",
+          "confidence": 0.9734264612197876
+        }
+      ],
+      "video_accuracy": 1.0
+    },
+    {
+      "seconds": 2,
+      "seed": 44,
+      "windows": 112,
+      "correct": 110,
+      "accuracy": 0.9821428571428571,
+      "confusion": [
+        [
+          39,
+          0,
+          0
+        ],
+        [
+          2,
+          40,
+          0
+        ],
+        [
+          0,
+          0,
+          31
+        ]
+      ],
+      "errors": [
+        {
+          "video": "pretty25_01",
+          "center_s": 16.0,
+          "predicted": "miniskirt"
+        },
+        {
+          "video": "pretty25_01",
+          "center_s": 21.5,
+          "predicted": "miniskirt"
+        }
+      ],
+      "videos": [
+        {
+          "id": "miniskirt_01",
+          "actual": "miniskirt",
+          "prediction": "miniskirt",
+          "confidence": 0.9548380970954895
+        },
+        {
+          "id": "pretty25_01",
+          "actual": "pretty25",
+          "prediction": "pretty25",
+          "confidence": 0.7409318685531616
+        },
+        {
+          "id": "tell_me_01",
+          "actual": "tell_me",
+          "prediction": "tell_me",
+          "confidence": 0.9426299929618835
+        }
+      ],
+      "video_accuracy": 1.0
+    }
+  ],
+  "summary": {
+    "1": {
+      "mean": 0.9523809523809524,
+      "std": 0.004208968935634249
+    },
+    "2": {
+      "mean": 0.9910714285714285,
+      "std": 0.007290148043997574
+    }
+  }
+}

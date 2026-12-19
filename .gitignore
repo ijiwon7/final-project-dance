@@ -1,0 +1,7 @@
+videos.local.json
+data/raw_videos/
+*.mov
+*.mp4
+__pycache__/
+.vscode/
+.DS_Store
