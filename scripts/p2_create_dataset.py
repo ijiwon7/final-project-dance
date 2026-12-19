@@ -14,9 +14,9 @@ def create_sequences(motion):
 
 
 def main():
-    manifest = ROOT / 'data/splits.json'
+    manifest = ROOT / 'data/a5_splits.json'
     if not manifest.exists():
-        raise ValueError('학습/테스트용 독립 영상이 더 필요합니다. data/splits.json을 먼저 작성하세요.')
+        raise ValueError('학습/테스트용 독립 영상이 더 필요합니다. data/a5_splits.json을 먼저 작성하세요.')
     rows = json.loads(manifest.read_text())
     labels = {name: i for i, name in enumerate(sorted({r['class_name'] for r in rows}))}
     if len(labels) < 3:
@@ -40,7 +40,11 @@ def main():
                 raise ValueError(f'{name}: independent {split} video missing')
             for row in chosen:
                 motion = np.load(ROOT / 'data/processed' / name / (row['video_id'] + '.npy'))
-                clips = create_sequences(motion)
+                start = row.get('start_frame',0)
+                end = row.get('end_frame',len(motion))
+                if not 0 <= start < end <= len(motion):
+                    raise ValueError('Invalid clip range')
+                clips = create_sequences(motion[start:end])
                 if len(clips) == 0:
                     raise ValueError('Video is too short: ' + row['video_id'])
                 xs.extend(clips)

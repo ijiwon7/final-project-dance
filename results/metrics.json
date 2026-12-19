@@ -1,0 +1,50 @@
+{
+  "test_video_count": 3,
+  "test_video_accuracy": 0.6666666666666666,
+  "test_window_count": 57,
+  "test_window_accuracy": 0.38596491228070173,
+  "confusion_matrix_unit": "original video",
+  "confusion_matrix": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ]
+  ],
+  "classes": [
+    "miniskirt",
+    "pretty25",
+    "tell_me"
+  ],
+  "videos": [
+    {
+      "video_id": "miniskirt_02",
+      "true_class": "miniskirt",
+      "predicted_class": "miniskirt",
+      "window_count": 19
+    },
+    {
+      "video_id": "pretty25_02",
+      "true_class": "pretty25",
+      "predicted_class": "pretty25",
+      "window_count": 19
+    },
+    {
+      "video_id": "tell_me_02",
+      "true_class": "tell_me",
+      "predicted_class": "pretty25",
+      "window_count": 19
+    }
+  ],
+  "limitation": "Small Assignment 5 pilot; not a final generalization result."
+}

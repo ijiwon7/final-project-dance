@@ -1,0 +1,44 @@
+[
+  {
+    "class_name": "pretty25",
+    "video_id": "pretty25_01",
+    "source_group": "pretty25_original_01",
+    "split": "train"
+  },
+  {
+    "class_name": "tell_me",
+    "video_id": "tell_me_01",
+    "source_group": "tell_me_original_01",
+    "split": "train"
+  },
+  {
+    "class_name": "miniskirt",
+    "video_id": "miniskirt_01",
+    "source_group": "miniskirt_original_01",
+    "split": "train"
+  },
+  {
+    "class_name": "pretty25",
+    "video_id": "pretty25_02",
+    "source_group": "pretty25_original_02",
+    "split": "test",
+    "start_frame": 441,
+    "end_frame": 741
+  },
+  {
+    "class_name": "tell_me",
+    "video_id": "tell_me_02",
+    "source_group": "tell_me_original_02",
+    "split": "test",
+    "start_frame": 174,
+    "end_frame": 474
+  },
+  {
+    "class_name": "miniskirt",
+    "video_id": "miniskirt_02",
+    "source_group": "miniskirt_original_02",
+    "split": "test",
+    "start_frame": 100,
+    "end_frame": 400
+  }
+]
