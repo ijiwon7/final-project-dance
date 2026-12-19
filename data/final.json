@@ -1,0 +1,254 @@
+[
+  {
+    "id": "pretty25_01",
+    "label": "예쁜 나이 25살",
+    "channel": "나나춤 nanachoom",
+    "url": "https://youtube.com/shorts/ouDVg9v3IxE",
+    "roi": [
+      35,
+      350,
+      560,
+      905
+    ],
+    "start": 150,
+    "split": "train"
+  },
+  {
+    "id": "pretty25_02",
+    "label": "예쁜 나이 25살",
+    "channel": "옐로그 Yellog",
+    "url": "https://youtube.com/shorts/7sricqi0R80",
+    "roi": [
+      10,
+      285,
+      666,
+      1015
+    ],
+    "start": 441,
+    "split": "train"
+  },
+  {
+    "id": "pretty25_03",
+    "label": "예쁜 나이 25살",
+    "channel": "Terp Sii",
+    "url": "https://youtube.com/shorts/q0TNZll6fGM",
+    "roi": [
+      133,
+      482,
+      408,
+      933
+    ],
+    "start": 133,
+    "split": "train"
+  },
+  {
+    "id": "pretty25_04",
+    "label": "예쁜 나이 25살",
+    "channel": "댄싱꽥꽥 Dancing Duck",
+    "url": "https://youtube.com/shorts/HpBZHpcF6Wg",
+    "roi": [
+      0,
+      260,
+      760,
+      1180
+    ],
+    "start": 206,
+    "split": "train"
+  },
+  {
+    "id": "pretty25_05",
+    "label": "예쁜 나이 25살",
+    "channel": "YURIM MOVES",
+    "url": "https://youtube.com/shorts/BDeGOUxg6sY",
+    "roi": [
+      337,
+      100,
+      760,
+      1066
+    ],
+    "start": 105,
+    "split": "val"
+  },
+  {
+    "id": "pretty25_06",
+    "label": "예쁜 나이 25살",
+    "channel": "리하클 LIHACLE",
+    "url": "https://youtube.com/shorts/os0LoOPY8Ec",
+    "roi": [
+      0,
+      150,
+      760,
+      1066
+    ],
+    "start": 207,
+    "split": "test"
+  },
+  {
+    "id": "tell_me_01",
+    "label": "Tell Me",
+    "channel": "이월 EWOLL",
+    "url": "https://youtube.com/shorts/SFfdXaLdnQA",
+    "roi": [
+      28,
+      330,
+      555,
+      780
+    ],
+    "start": 105,
+    "split": "train"
+  },
+  {
+    "id": "tell_me_02",
+    "label": "Tell Me",
+    "channel": "Chanieme",
+    "url": "https://youtube.com/shorts/_gKEkQHA5_g",
+    "roi": [
+      0,
+      160,
+      412,
+      1050
+    ],
+    "start": 174,
+    "split": "train"
+  },
+  {
+    "id": "tell_me_03",
+    "label": "Tell Me",
+    "channel": "onmyday",
+    "url": "https://youtube.com/shorts/64L8ADpqZVg",
+    "roi": [
+      346,
+      165,
+      984,
+      1430
+    ],
+    "start": 175,
+    "split": "train"
+  },
+  {
+    "id": "tell_me_04",
+    "label": "Tell Me",
+    "channel": "애매한 윤라떼",
+    "url": "https://youtube.com/shorts/w637w5kMeP8",
+    "roi": [
+      0,
+      0,
+      984,
+      1488
+    ],
+    "start": 234,
+    "split": "train"
+  },
+  {
+    "id": "tell_me_05",
+    "label": "Tell Me",
+    "channel": "imsun",
+    "url": "https://youtube.com/shorts/7ohO5AOZ88Y",
+    "roi": [
+      0,
+      0,
+      936,
+      1340
+    ],
+    "start": 168,
+    "split": "val"
+  },
+  {
+    "id": "tell_me_06",
+    "label": "Tell Me",
+    "channel": "meowta",
+    "url": "https://youtube.com/shorts/LVtcEl_Mii8",
+    "roi": [
+      0,
+      0,
+      936,
+      1340
+    ],
+    "start": 160,
+    "split": "test"
+  },
+  {
+    "id": "miniskirt_01",
+    "label": "짧은 치마",
+    "channel": "나나춤 nanachoom",
+    "url": "https://youtube.com/shorts/3Pv_WKp1dAk",
+    "roi": [
+      28,
+      350,
+      555,
+      900
+    ],
+    "start": 100,
+    "split": "train"
+  },
+  {
+    "id": "miniskirt_02",
+    "label": "짧은 치마",
+    "channel": "More 하은",
+    "url": "https://youtube.com/shorts/MpMu44-DDa8",
+    "roi": [
+      0,
+      0,
+      970,
+      1564
+    ],
+    "start": 100,
+    "split": "train"
+  },
+  {
+    "id": "miniskirt_04",
+    "label": "짧은 치마",
+    "channel": "몸치탈출연구소 (Fast dance)",
+    "url": "https://youtube.com/shorts/-DV9skHPWHw",
+    "roi": [
+      0,
+      0,
+      962,
+      1122
+    ],
+    "start": 159,
+    "split": "train"
+  },
+  {
+    "id": "miniskirt_05",
+    "label": "짧은 치마",
+    "channel": "은아로운 댄스생활",
+    "url": "https://youtube.com/shorts/LL9srWmOw_w",
+    "roi": [
+      0,
+      0,
+      962,
+      1372
+    ],
+    "start": 44,
+    "split": "train"
+  },
+  {
+    "id": "miniskirt_08",
+    "label": "짧은 치마",
+    "channel": "@sylove835",
+    "url": "https://youtube.com/shorts/f9XEOVrAt3g",
+    "roi": [
+      125,
+      0,
+      860,
+      1020
+    ],
+    "start": 57,
+    "split": "val"
+  },
+  {
+    "id": "miniskirt_09",
+    "label": "짧은 치마",
+    "channel": "@fbdanceacademy2010",
+    "url": "https://youtube.com/shorts/LWi9FPcZaPQ",
+    "roi": [
+      42,
+      205,
+      492,
+      1170
+    ],
+    "start": 42,
+    "split": "test"
+  }
+]
